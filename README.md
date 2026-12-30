@@ -6,7 +6,7 @@ This simple web application allows you to explore random cat images and cat bree
 
 ## Live Demo
 
-Check out the live demo of the project: [Random Cat Image and Breed Viewer](https://react-query-random-cats.netlify.app/)
+Check out the live demo of the project: [Random Cat Image and Breed Viewer](https://react-query-random-cats.vercel.app/)
 
 ## Features
 
@@ -22,7 +22,7 @@ Check out the live demo of the project: [Random Cat Image and Breed Viewer](http
 
 ## How to Use
 
-1. Open the live demo link: [Random Cat Image and Breed Viewer](https://react-query-random-cats.netlify.app/)
+1. Open the live demo link: [Random Cat Image and Breed Viewer](https://react-query-random-cats.vercel.app/)
 2. Click the "MJAU CATS!!!" button to fetch a new random cat image and its breed.
 3. Explore details about the cat breed, including its origin and temperament.
 
