@@ -18,7 +18,7 @@ const RandomCatPage: React.FC = () => {
   });
 
   if (breedsError || imageError) {
-    return <Alert variant="error">Oops! Something went wrong.</Alert>;
+    return <Alert variant="danger">Oops! The cat breeds could not be loaded. Please try again later.</Alert>;
   }
 
   return (

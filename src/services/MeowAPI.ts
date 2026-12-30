@@ -40,7 +40,8 @@ export const getRandomCat = async () => {
 
 
 export const getRandomCatBreed = async () => {
-	const data = await get<CatBreedListResponse>("breeds");
+	// Our own server asks The Cat API, because the list of breeds needs a key
+	const { data } = await axios.get<CatBreedListResponse>("/api/breeds", { timeout: 10000 });
 	const randomIndex = Math.floor(Math.random() * data.length);
 	return data[randomIndex];
   };
